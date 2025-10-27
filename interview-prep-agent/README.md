@@ -71,44 +71,65 @@ This AI Agent takes a company's name, role, and job description (JD) as input an
 ### Python Dependencies
 pip install google-generativeai requests
 
-## 🚀 Setup
+## 🚀 Deployment Options
 
-### 1. Get Gemini API Key
+### Quick Deploy with Script
 
-1. Visit [Google AI Studio](https://aistudio.google.com/app/apikey)
-2. Generate a free API key
-3. Set it as environment variable:
+For Vercel deployment, you can use the included deployment script:
 
-```
-export GOOGLE_API_KEY="your-api-key-here"
-```
-
-Or on Windows:
-```
-set GOOGLE_API_KEY=your-api-key-here
+```bash
+chmod +x deploy.sh
+./deploy.sh
 ```
 
-### 2. Install Dependencies
+This will automatically install dependencies, set up Vercel, and deploy your app.
 
-```
-pip install -r requirements.txt
-```
+### Manual Vercel Deployment
 
-### 3. Run the Agent
+1. **Install Vercel CLI**:
+   ```bash
+   npm install -g vercel
+   ```
 
-#### Option A: Command Line (Original)
-```
-python interview_prep_agent.py
-```
+2. **Deploy**:
+   ```bash
+   vercel
+   ```
 
-#### Option B: Web Application (Recommended)
-```
-python app.py
-```
+3. **Set environment variable**:
+   ```bash
+   vercel env add GOOGLE_API_KEY
+   ```
 
-Then open http://localhost:5000 in your browser for the full web interface!
+The `vercel.json` file is already configured for optimal deployment.
 
-## 🌐 Web Application Features
+### Heroku Deployment
+
+The `Procfile` is included for Heroku deployment:
+
+1. **Install Heroku CLI**
+2. **Create app**:
+   ```bash
+   heroku create your-app-name
+   ```
+3. **Set API key**:
+   ```bash
+   heroku config:set GOOGLE_API_KEY=your-key-here
+   ```
+4. **Deploy**:
+   ```bash
+   git push heroku main
+   ```
+
+### Railway/Render Deployment
+
+Both platforms support direct GitHub integration. Just connect your repository and they'll handle the deployment automatically.
+
+## ⚠️ GitHub Pages Limitation
+
+**GitHub Pages only supports static websites** (HTML, CSS, JS). Since your app uses Flask (Python backend) for AI processing, it cannot be deployed directly to GitHub Pages. You need a platform that supports Python runtime.
+
+## 🔧 Local Development
 
 The web application provides a beautiful, modern interface with:
 

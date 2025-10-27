@@ -1,0 +1,47 @@
+{
+  "company": "Amazon",
+  "role": "Backend Developer",
+  "rounds": [
+    {
+      "type": "Coding",
+      "topics": [
+        "Node.js",
+        "Python",
+        "RESTful APIs",
+        "Data structures",
+        "Algorithms",
+        "SQL"
+      ]
+    },
+    {
+      "type": "MCQ",
+      "topics": [
+        "Database design",
+        "NoSQL"
+      ]
+    },
+    {
+      "type": "HR",
+      "topics": [
+        "Behavioral Questions",
+        "Communication",
+        "Cultural Fit"
+      ]
+    }
+  ],
+  "difficulty": "Medium-Hard",
+  "recommended_order": [
+    "Coding",
+    "MCQ",
+    "HR"
+  ],
+  "estimated_prep_time_weeks": 4,
+  "key_skills": [
+    "Node.js",
+    "Python",
+    "RESTful APIs",
+    "Database design",
+    "Data structures"
+  ],
+  "resources": null
+}

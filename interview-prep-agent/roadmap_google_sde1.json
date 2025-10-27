@@ -1,0 +1,57 @@
+{
+  "company": "Google",
+  "role": "SDE-1",
+  "rounds": [
+    {
+      "type": "Coding",
+      "topics": [
+        "Python",
+        "Java",
+        "C++",
+        "REST APIs",
+        "Data structures",
+        "Algorithms"
+      ]
+    },
+    {
+      "type": "MCQ",
+      "topics": [
+        "Microservices"
+      ]
+    },
+    {
+      "type": "System Design",
+      "topics": [
+        "System design",
+        "Scalability"
+      ]
+    },
+    {
+      "type": "HR",
+      "topics": [
+        "Behavioral Questions",
+        "Communication",
+        "Cultural Fit"
+      ]
+    }
+  ],
+  "difficulty": "Hard",
+  "recommended_order": [
+    "Coding",
+    "System Design",
+    "MCQ",
+    "HR"
+  ],
+  "estimated_prep_time_weeks": 6,
+  "key_skills": [
+    "Python",
+    "Java",
+    "C++",
+    "REST APIs",
+    "Microservices",
+    "Data structures",
+    "Algorithms",
+    "System design"
+  ],
+  "resources": null
+}

@@ -1,0 +1,72 @@
+{
+  "company": "Amazon",
+  "role": "Backend Developer",
+  "rounds": [
+    {
+      "type": "Online Assessment",
+      "topics": ["Coding Problems", "Work Simulation", "Logic Puzzles"],
+      "duration_minutes": 120,
+      "difficulty": "Medium"
+    },
+    {
+      "type": "MCQ",
+      "topics": ["OS", "DBMS", "Networks", "AWS Services"],
+      "duration_minutes": 30,
+      "difficulty": "Easy"
+    },
+    {
+      "type": "Coding",
+      "topics": ["Arrays", "Strings", "Trees", "Graphs", "Dynamic Programming", "Two Pointers"],
+      "duration_minutes": 45,
+      "difficulty": "Medium"
+    },
+    {
+      "type": "System Design",
+      "topics": ["AWS Architecture", "Scalability", "Database Design", "API Design", "Microservices"],
+      "duration_minutes": 60,
+      "difficulty": "Medium-Hard"
+    },
+    {
+      "type": "HR/Leadership Principles",
+      "topics": [
+        "Customer Obsession",
+        "Ownership",
+        "Invent and Simplify",
+        "Learn and Be Curious",
+        "Deliver Results"
+      ],
+      "duration_minutes": 30,
+      "difficulty": "Medium"
+    }
+  ],
+  "difficulty": "Medium-Hard",
+  "recommended_order": ["DSA", "Coding", "AWS", "System Design", "Leadership Principles", "Behavioral"],
+  "estimated_prep_time_weeks": 4,
+  "key_skills": [
+    "Node.js",
+    "Python",
+    "AWS (EC2, S3, Lambda)",
+    "MySQL",
+    "MongoDB",
+    "Docker",
+    "Kubernetes",
+    "REST APIs"
+  ],
+  "resources": {
+    "Coding": [
+      "LeetCode - Amazon Tagged Questions",
+      "AlgoExpert",
+      "HackerRank"
+    ],
+    "System Design": [
+      "AWS Solutions Architect Course",
+      "Grokking System Design",
+      "Database Design Fundamentals"
+    ],
+    "Leadership Principles": [
+      "Amazon Leadership Principles Deep Dive",
+      "STAR Method Examples",
+      "Bar Raiser Interview Prep"
+    ]
+  }
+}

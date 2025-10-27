@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interview Prep Agent - AI-Powered Roadmap Generator</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <div class="header-content">
+                <div class="logo">
+                    <i class="fas fa-brain"></i>
+                    <h1>Interview Prep Agent</h1>
+                </div>
+                <p class="subtitle">AI-Powered Interview Preparation Roadmap Generator</p>
+            </div>
+        </header>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <div class="form-section">
+                <div class="form-card">
+                    <h2><i class="fas fa-plus-circle"></i> Generate Your Roadmap</h2>
+                    <form id="roadmapForm">
+                        <div class="form-group">
+                            <label for="company">
+                                <i class="fas fa-building"></i> Company Name
+                            </label>
+                            <input type="text" id="company" name="company" placeholder="e.g., Google, Amazon, Microsoft" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="role">
+                                <i class="fas fa-user-tie"></i> Job Role
+                            </label>
+                            <input type="text" id="role" name="role" placeholder="e.g., SDE-1, Backend Developer, Data Scientist" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="job_description">
+                                <i class="fas fa-file-alt"></i> Job Description
+                            </label>
+                            <textarea id="job_description" name="job_description" rows="8"
+                                placeholder="Paste the complete job description here. Include requirements, responsibilities, and qualifications..." required></textarea>
+                            <small class="help-text">The more detailed the job description, the better the roadmap!</small>
+                        </div>
+
+                        <button type="submit" class="generate-btn" id="generateBtn">
+                            <i class="fas fa-magic"></i>
+                            <span>Generate Roadmap</span>
+                        </button>
+                    </form>
+                </div>
+            </div>
+
+            <!-- Results Section -->
+            <div class="results-section" id="resultsSection" style="display: none;">
+                <div class="results-card">
+                    <div class="results-header">
+                        <h2><i class="fas fa-chart-line"></i> Your Interview Preparation Roadmap</h2>
+                        <button class="download-btn" id="downloadBtn">
+                            <i class="fas fa-download"></i> Download JSON
+                        </button>
+                    </div>
+
+                    <div id="roadmapContent">
+                        <!-- Roadmap content will be inserted here -->
+                    </div>
+                </div>
+            </div>
+
+            <!-- Loading Overlay -->
+            <div class="loading-overlay" id="loadingOverlay" style="display: none;">
+                <div class="loading-content">
+                    <div class="spinner"></div>
+                    <h3>Generating Your Roadmap...</h3>
+                    <p>Our AI agents are analyzing the job description and building your personalized preparation plan.</p>
+                    <div class="progress-steps">
+                        <div class="step active" data-step="1">
+                            <i class="fas fa-file-alt"></i>
+                            <span>Parsing JD</span>
+                        </div>
+                        <div class="step" data-step="2">
+                            <i class="fas fa-search"></i>
+                            <span>Researching Process</span>
+                        </div>
+                        <div class="step" data-step="3">
+                            <i class="fas fa-cogs"></i>
+                            <span>Building Roadmap</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <div class="footer-content">
+                <p>&copy; 2025 Interview Prep Agent. Built with AI for interview success.</p>
+                <div class="footer-links">
+                    <a href="https://github.com/aaryxnblondead/interview-prep-agent" target="_blank">
+                        <i class="fab fa-github"></i> GitHub
+                    </a>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</body>
+</html>

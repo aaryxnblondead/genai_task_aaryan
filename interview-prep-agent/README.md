@@ -79,18 +79,55 @@ pip install google-generativeai requests
 2. Generate a free API key
 3. Set it as environment variable:
 
+```
 export GOOGLE_API_KEY="your-api-key-here"
+```
 
 Or on Windows:
+```
 set GOOGLE_API_KEY=your-api-key-here
+```
 
 ### 2. Install Dependencies
 
-pip install google-generativeai requests
+```
+pip install -r requirements.txt
+```
 
 ### 3. Run the Agent
 
+#### Option A: Command Line (Original)
+```
 python interview_prep_agent.py
+```
+
+#### Option B: Web Application (Recommended)
+```
+python app.py
+```
+
+Then open http://localhost:5000 in your browser for the full web interface!
+
+## 🌐 Web Application Features
+
+The web application provides a beautiful, modern interface with:
+
+- **Interactive Form**: Easy input for company, role, and job description
+- **Real-time Generation**: Live progress indicators during roadmap creation
+- **Visual Roadmap Display**: Beautiful cards showing interview rounds, topics, and skills
+- **Download Functionality**: Export your roadmap as JSON
+- **Responsive Design**: Works perfectly on desktop and mobile devices
+- **Modern UI**: Clean, professional design with smooth animations
+
+### Web App Screenshots
+
+The web interface includes:
+- Company and role input fields
+- Large job description textarea
+- Animated loading states with progress steps
+- Color-coded interview rounds (Coding, System Design, MCQ, HR)
+- Skill tags and preparation order
+- One-click JSON download
 
 ## 💻 Usage
 
